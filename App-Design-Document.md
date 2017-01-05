@@ -20,13 +20,13 @@
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+The TipPro App can be used while dining out at a restaurant to help you quickly and efficiently determine the tip amount and the total amount for your bill.
 
 #### Audience
-[who is this app targeting?]
+TipPro is designed to be used by people of all ages that eat out or need to determine a tip amount.  It can be used for food, service or cab fare situations.
 
 #### Experience
-[how will your users interact with this app?]
+TipPro starts off with a very simple design that allows for the user to quickly enter the amount of the bill before tip.  The user would then select the preset tip percentages(15%, 18%, 20%) that are common in most parts of the world.  After selecting the tip percentage the user then will touch the calculate button and the app will fill in the tip amount field and the total amount field.  The user can then transpose this information to their check.  TipPro makes determining tip a breeze.
 
 [Back to top ^](#)
 
